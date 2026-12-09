@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; padding: 16px; color: #1f2933; }
+.card { max-width: 800px; margin: 0 auto; background: #fff; border-radius: 8px; overflow: hidden; }
+.header { background: #111827; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.header h1 { margin: 0; font-size: 22px; }
+.subtitle { margin: 4px 0 0; font-size: 13px; }
+.release { background: #374151; padding: 4px 10px; border-radius: 4px; font-size: 13px; }
+.banner { background: #fff3cd; color: #7a4b00; margin: 16px 20px; padding: 10px 14px; border-radius: 4px; font-weight: bold; }
+.counts { display: flex; gap: 24px; padding: 0 20px; flex-wrap: wrap; }
+.counts strong { font-size: 24px; margin-right: 4px; }
+section { padding: 8px 20px 16px; }
+.list-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.list { list-style: none; padding: 0; margin: 8px 0; }
+.service { display: grid; grid-template-columns: 1.2fr 0.8fr 2fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e5e7eb; align-items: center; }
+.badge { padding: 3px 8px; border-radius: 4px; font-size: 13px; font-weight: bold; width: fit-content; }
+.operational { background: #d1fae5; color: #065f46; }
+.degraded { background: #fef3c7; color: #92400e; }
+.outage { background: #fee2e2; color: #991b1b; }
+.field { display: flex; flex-direction: column; margin-bottom: 12px; }
+label { font-weight: bold; margin-bottom: 4px; }
+select, textarea { padding: 8px; font-size: 14px; border: 1px solid #9ca3af; border-radius: 4px; }
+button { background: #2563eb; color: #fff; border: 0; padding: 10px 16px; border-radius: 4px; font-size: 14px; cursor: pointer; }
+.error { color: #b91c1c; font-size: 13px; margin-top: 4px; min-height: 16px; }
+.message { color: #065f46; font-weight: bold; min-height: 20px; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+@media (max-width: 600px) {
+ .service { grid-template-columns: 1fr; gap: 4px; }
+ .header { flex-direction: column; align-items: flex-start; }
+}
